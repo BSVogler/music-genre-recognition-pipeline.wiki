@@ -1,2 +1,3 @@
 ### Table of Contents
-[[Preliminaries]]
+* [[Preliminaries]]
+* [[Preparing a dataset]]
