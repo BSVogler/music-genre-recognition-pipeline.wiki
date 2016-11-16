@@ -29,6 +29,7 @@ Outside of the python libraries we also require some command line tools:
 
   * [sonic-annotator](http://vamp-plugins.org/sonic-annotator/) (Vamp plug-in host, extraction utility)
   * youtube-dl (to query data)
+  * ffmpeg (to split song in a 30 second batch)
 
 Youtube-dl can be installed via
 ```shell
