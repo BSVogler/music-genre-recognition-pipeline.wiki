@@ -41,4 +41,6 @@ And we also need to install some Vamp plugins:
   * [QM-Vamp Plugins](https://code.soundsoftware.ac.uk/projects/qm-vamp-plugins/files)
   * [BBC Vamp Plugins](https://github.com/bbcrd/bbc-vamp-plugins/releases)
 
-Refer to [here](http://mtg.upf.edu/technologies/melodia?p=Download%20and%20installation) for instructions to install vamp plugins on different platforms.
+Install path:
+* Linux `/usr/local/lib/vamp`
+* Mac `/Library/Audio/Plug-Ins/Vamp`
