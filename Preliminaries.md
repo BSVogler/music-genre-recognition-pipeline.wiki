@@ -42,5 +42,5 @@ And we also need to install some Vamp plugins:
   * [BBC Vamp Plugins](https://github.com/bbcrd/bbc-vamp-plugins/releases)
 
 Install path:
-* Linux `/usr/local/lib/vamp`
+* Linux `/usr/local/lib/vamp` (you may mkdir the vamp folder)
 * Mac `/Library/Audio/Plug-Ins/Vamp`
