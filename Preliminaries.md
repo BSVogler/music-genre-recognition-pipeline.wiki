@@ -1,18 +1,19 @@
-You need a unix system for anything to work.
+You need a **unix** system (mac os, linux) for the pipeline to work.
 
-This guide will show how to use the code. First clone the git repo, and switch the branch to working-model-0.1
-```shell
-git clone https://github.com/amirothman/genre-erkennung-pipeline
-cd genre-erkennung-pipeline
-git checkout working-model-0.1
-```
-
-Now you should have all the code. But not yet all the data and the dependencies. But first, let's go through the requirement:
+This guide will show how to install and use the software. We will install the following dependencies:
 
   * keras (deep learning python framework)
   * sklearn (machine learning library)
   * matplotlib (plotting)
   * hdf5 (file format)
+
+First clone the git repo.
+```shell
+git clone https://github.com/amirothman/genre-erkennung-pipeline
+cd genre-erkennung-pipeline
+```
+
+Now you should have all the code. But not yet all the data and the dependencies.
  
 On Mac OS X hdf5 can be installed via `brew`
 ```shell
@@ -25,7 +26,7 @@ To install the python libraries:
   * `sudo python3 -m pip install sklearn`
   * `sudo python3 -m pip install matplotlib`
 
-Outside of the python libraries we also require some command line tools:
+We also require some command line tools for the feature extraction:
 
   * [sonic-annotator](http://vamp-plugins.org/sonic-annotator/) (Vamp plug-in host, extraction utility)
   * youtube-dl (to query data)
